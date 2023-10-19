@@ -1,8 +1,3 @@
-# Simple-Meeting
-
-## Overview
-This is a sample app for the meeting conference. You can access it here: <p> https://iotum.github.io/iotum-samples/simple-meeting/
-
 ## Login Instructions
 To log in to the application, you'll need the following details:
 - Domain Input
