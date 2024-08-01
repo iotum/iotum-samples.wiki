@@ -29,12 +29,14 @@ To log in to the application, you'll need the following details:
      > `https://iotum.callbridge.rocks/enterprise_api/authenticate`
 
 3. **Adding Query Parameters**:
-   - In the Query Params section, create two keys: `email` and `password`.
+   - In the Query Params section, create one key: `api_token`
+     - "API Tokens" can be managed in the "Developers" section of the Admin UI, accessible by reseller admins or company admins. 
    - Input your account information corresponding to these keys:
    
-![image](https://github.com/iotum/iotum-samples/assets/109609935/7b33b375-cc1f-432a-9bba-bc4cfb81225c)
+<img width="849" alt="image" src="https://github.com/user-attachments/assets/a9ad0189-952a-416d-aaf1-0e8356c2ccf9">
 
-4. **Fetching the Token**:
+
+4. **Fetching the auth token**:
    - Click `Send`.
    - Once the request is processed, you will receive your `auth_token` in the body of the response. 
 
